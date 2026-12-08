@@ -13,7 +13,7 @@
 
   &__title {
     @include mixin.title(
-      $size: 3rem,
+      $size: clamp(2.25rem, 4vw, 3rem),
       $color: var.$text-primary
     );
 
@@ -34,6 +34,7 @@
   &__text {
     @include mixin.text();
 
+    max-width: 600px;
     line-height: 1.8;
     margin-bottom: 1.5rem;
   }

@@ -17557,7 +17557,7 @@ body {
 .intro__title {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 700;
-  font-size: 3rem;
+  font-size: clamp(2.25rem, 4vw, 3rem);
   color: #332d2d;
   line-height: 1.2;
   letter-spacing: 0.5px;
@@ -17578,6 +17578,7 @@ body {
   font-size: 1rem;
   color: #4b5563;
   line-height: 1.6;
+  max-width: 600px;
   line-height: 1.8;
   margin-bottom: 1.5rem;
 }
