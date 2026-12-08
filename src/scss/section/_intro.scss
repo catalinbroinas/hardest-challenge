@@ -1,3 +1,4 @@
+@use 'sass:color';
 @use '../base/variables' as var;
 @use '../base/mixins' as mixin;
 
@@ -43,7 +44,8 @@
     background-color: var.$primary;
     color: var.$text-white;
     border-radius: 0.5rem;
-    box-shadow: 0 4px 12px rgba(98, 0, 234, 0.20);
+    box-shadow: 0 4px 12px rgba(101, 31, 255, 0.16);
+    
     transition:
       transform 0.2s ease,
       box-shadow 0.2s ease,
@@ -51,14 +53,18 @@
 
     @media (hover: hover) {
       &:hover {
-        box-shadow: 0 6px 16px rgba(98, 0, 234, 0.25);
+        background-color: color.scale(
+          var.$primary, $lightness: -10%
+        );
+
+        box-shadow: 0 6px 16px rgba(101, 31, 255, 0.22);
         transform: translateY(-2px);
       }
     }
 
     &:active {
       transform: translateY(0);
-      box-shadow: 0 2px 6px rgba(98, 0, 234, 0.18);
+      box-shadow: 0 2px 6px rgba(101, 31, 255, 0.14);
     }
   }
 }
