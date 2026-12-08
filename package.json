@@ -1,8 +1,8 @@
 {
-  "name": "template-mdbootstrap-5",
+  "name": "hardest-challenge",
   "version": "1.0.0",
   "author": "Catalin Broinas",
-  "description": "A reusable static website template built with MDB UI Kit and Sass.",
+  "description": "An experimental landing page for a hardest challenge: '7 mountains in 7 days'.",
   "private": true,
   "type": "module",
   "scripts": {
