@@ -1,0 +1,14 @@
+@use '../base/variables' as var;
+@use '../base/mixins' as mixin;
+
+.footer {
+  background-color: var.$bg-section;
+
+  &__copyright {
+    @include mixin.text-footer();
+    text-align: center;
+
+    padding: 1rem;
+    margin: 0;
+  }
+}

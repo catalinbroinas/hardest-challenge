@@ -1,0 +1,81 @@
+@use 'sass:color';
+
+// =================================
+//   COLORS
+// =================================
+
+// Brand
+$brand: #651fff;
+
+// Semantic UI
+$primary: $brand;
+
+// Backgrounds
+$bg-page: #fbfbfb;
+$bg-surface: #ffffff;
+$bg-section: #f5f5f5;
+$bg-accent: #f3eaff;
+
+// Text
+$text-primary: #332d2d;
+$text-secondary: #4b5563;
+$text-muted: #6b7280;
+$text-white: #ffffff;
+$text-accent: #6200ea;
+
+// =================================
+//   TYPOGRAPHY
+// =================================
+
+// Fonts
+$font-title: "Roboto", Arial, Helvetica, sans-serif;
+$font-text: "Open Sans", Verdana, Tahoma, sans-serif;
+
+// Base size
+$fs-base: 1rem;
+
+// Font size scale
+$fs-xs: $fs-base * 0.75;
+$fs-sm: $fs-base * 0.875;
+$fs-lg: $fs-base * 1.25;
+$fs-xl: $fs-base * 1.5;
+$fs-2xl: $fs-base * 2;
+$fs-3xl: $fs-base * 3;
+$fs-4xl: $fs-base * 4;
+
+// Line heights
+$lh-tight: 1.2;
+$lh-snug: 1.4;
+$lh-base: 1.6;
+$lh-relaxed: 1.8;
+
+// Card font sizes
+$fs-card-title: $fs-base * 1.35;
+$fs-card-subtitle: $fs-base * 1.125;
+$fs-card-text: $fs-base;
+
+// =================================
+//   LAYOUT
+// =================================
+
+$navbar-height: 71.2px;
+$navbar-mobile-height: 60px;
+
+// Section spacing
+$section-spacing-xs: 3rem;
+$section-spacing-sm: 4rem;
+$section-spacing-md: 5rem;
+$section-spacing-lg: 6rem;
+$section-spacing-xl: 8rem;
+
+// =================================
+//   BREAKPOINTS
+// =================================
+
+$breakpoints: (
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);

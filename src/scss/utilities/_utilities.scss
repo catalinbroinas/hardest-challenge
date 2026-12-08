@@ -1,0 +1,70 @@
+@use '../base/variables' as var;
+@use '../base/mixins' as mixin;
+
+// =================================
+//   TYPOGRAPHY
+// =================================
+
+.title { 
+  @include mixin.title();
+}
+
+.subtitle {
+  @include mixin.subtitle();
+}
+
+.text {
+  @include mixin.text();
+}
+
+.text-muted-custom {
+  @include mixin.text-muted();
+}
+
+.text-copyright {
+  @include mixin.text-footer();
+}
+
+.card-title {
+  @include mixin.card-title();
+}
+
+.card-subtitle {
+  @include mixin.card-subtitle();
+}
+
+.card-text {
+  @include mixin.card-text();
+}
+
+// =================================
+//   SPACING
+// =================================
+
+.scroll-margin {
+  scroll-margin-top: var.$navbar-mobile-height + 21px;
+
+  @include mixin.media-breakpoint-up(lg) {
+    scroll-margin-top: var.$navbar-height + 21px;
+  }
+}
+
+.section-margin {
+  margin-bottom: var.$section-spacing-xs;
+
+  @include mixin.media-breakpoint-up(sm) {
+    margin-bottom: var.$section-spacing-sm;
+  }
+
+  @include mixin.media-breakpoint-up(lg) {
+    margin-bottom: var.$section-spacing-md;
+  }
+
+  @include mixin.media-breakpoint-up(xl) {
+    margin-bottom: var.$section-spacing-lg;
+  }
+
+  @include mixin.media-breakpoint-up(xxl) {
+    margin-bottom: var.$section-spacing-xl;
+  }
+}
