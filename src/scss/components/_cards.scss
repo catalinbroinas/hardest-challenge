@@ -1,0 +1,117 @@
+@use '../base/variables' as var;
+@use '../base/mixins' as mixin;
+
+.card-mount {
+  height: 100%;
+  overflow: hidden;
+
+  background-color: var.$bg-surface;
+  border: 1px solid rgba(98, 0, 234, 0.06);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 16px rgba(51, 45, 45, 0.06);
+
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+
+  @media (hover: hover) {
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(51, 45, 45, 0.12);
+
+      .card-mount__image {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+  &__image-wrapper {
+    position: relative;
+    overflow: hidden;
+    margin: 1rem 1rem 0;
+    border-radius: 0.5rem;
+
+    @media (hover: hover) {
+      &:hover {
+        .card-mount__mask {
+          opacity: 1;
+        }
+      }
+    }
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+
+    transition: transform 350ms ease;
+  }
+
+  &__mask {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background-image: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.16) 0%,
+      rgba(255, 255, 255, 0.10) 100%
+    );
+
+    opacity: 0;
+    transition: opacity 250ms ease;
+  }
+
+  &__content {
+    padding: 1.25rem 1.5rem 1.5rem;
+  }
+
+  &__title {
+    @include mixin.card-title(1.5rem, var.$text-primary);
+
+    position: relative;
+    width: fit-content;
+    padding-bottom: 0.65rem;
+    margin-bottom: 0.5rem;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 2.5rem;
+      height: 3px;
+      border-radius: 2px;
+      background-color: var.$primary;
+    }
+  }
+
+  &__subtitle {
+    @include mixin.card-subtitle(0.95rem, var.$text-accent);
+
+    margin-bottom: 1rem;
+  }
+
+  &__text {
+    @include mixin.card-text();
+
+    margin-bottom: 0;
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(51, 45, 45, 0.12);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    &__image,
+    &__mask {
+      transition: none;
+    }
+  }
+}

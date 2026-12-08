@@ -17445,6 +17445,102 @@ body {
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
 }
 
+.card-mount {
+  height: 100%;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid rgba(98, 0, 234, 0.06);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 16px rgba(51, 45, 45, 0.06);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+@media (hover: hover) {
+  .card-mount:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(51, 45, 45, 0.12);
+  }
+  .card-mount:hover .card-mount__image {
+    transform: scale(1.05);
+  }
+}
+.card-mount__image-wrapper {
+  position: relative;
+  overflow: hidden;
+  margin: 1rem 1rem 0;
+  border-radius: 0.5rem;
+}
+@media (hover: hover) {
+  .card-mount__image-wrapper:hover .card-mount__mask {
+    opacity: 1;
+  }
+}
+.card-mount__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  transition: transform 350ms ease;
+}
+.card-mount__mask {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.1) 100%);
+  opacity: 0;
+  transition: opacity 250ms ease;
+}
+.card-mount__content {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+.card-mount__title {
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #332d2d;
+  line-height: 1.2;
+  position: relative;
+  width: fit-content;
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.5rem;
+}
+.card-mount__title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 2.5rem;
+  height: 3px;
+  border-radius: 2px;
+  background-color: #651fff;
+}
+.card-mount__subtitle {
+  font-family: "Open Sans", Verdana, Tahoma, sans-serif;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #6200ea;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+.card-mount__text {
+  font-family: "Open Sans", Verdana, Tahoma, sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+@media (hover: hover) {
+  .card-mount:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(51, 45, 45, 0.12);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-mount, .card-mount__image, .card-mount__mask {
+    transition: none;
+  }
+}
+
 .navbar {
   position: fixed;
   inset: 0 0 auto;
