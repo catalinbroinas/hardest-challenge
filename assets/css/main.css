@@ -17600,6 +17600,15 @@ body {
   transform: translateY(0);
   box-shadow: 0 2px 6px rgba(101, 31, 255, 0.14);
 }
+.intro__btn.btn.btn-primary:focus-visible {
+  outline: 2px solid #651fff;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro__btn.btn.btn-primary {
+    transition: none;
+  }
+}
 
 .title {
   font-family: "Roboto", Arial, Helvetica, sans-serif;

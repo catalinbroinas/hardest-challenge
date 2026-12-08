@@ -45,7 +45,7 @@
     color: var.$text-white;
     border-radius: 0.5rem;
     box-shadow: 0 4px 12px rgba(101, 31, 255, 0.16);
-    
+
     transition:
       transform 0.2s ease,
       box-shadow 0.2s ease,
@@ -65,6 +65,15 @@
     &:active {
       transform: translateY(0);
       box-shadow: 0 2px 6px rgba(101, 31, 255, 0.14);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var.$primary;
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
     }
   }
 }
