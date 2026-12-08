@@ -17560,13 +17560,14 @@ body {
   font-size: clamp(2.25rem, 4vw, 3rem);
   color: #332d2d;
   line-height: 1.2;
+  font-weight: 600;
   letter-spacing: 0.5px;
   margin-bottom: 0.5rem;
 }
 .intro__subtitle {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 700;
-  font-size: 1.35rem;
+  font-size: clamp(1.125rem, 3vw, 1.35rem);
   color: #6200ea;
   line-height: 1.2;
   letter-spacing: 0.25px;

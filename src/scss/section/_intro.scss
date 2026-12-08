@@ -17,6 +17,7 @@
       $size: clamp(2.25rem, 4vw, 3rem),
       $color: var.$text-primary
     );
+    font-weight: 600;
 
     letter-spacing: 0.5px;
     margin-bottom: 0.5rem;
@@ -24,7 +25,7 @@
 
   &__subtitle {
     @include mixin.title(
-      $size: 1.35rem,
+      $size: clamp(1.125rem, 3vw, 1.35rem),
       $color: var.$text-accent
     );
     
