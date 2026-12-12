@@ -4332,7 +4332,7 @@ textarea.form-control-lg {
   --mdb-card-cap-color: ;
   --mdb-card-height: ;
   --mdb-card-color: ;
-  --mdb-card-bg: #ffffff;
+  --mdb-card-bg: var(--mdb-surface-bg);
   --mdb-card-img-overlay-padding: 1.5rem;
   --mdb-card-group-margin: 0.75rem;
   position: relative;
