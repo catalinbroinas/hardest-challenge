@@ -10311,11 +10311,11 @@ body {
 }
 
 .scroll-margin {
-  scroll-margin-top: 81px;
+  scroll-margin-top: 21px;
 }
 @media (min-width: 992px) {
   .scroll-margin {
-    scroll-margin-top: 92.2px;
+    scroll-margin-top: 21px;
   }
 }
 
